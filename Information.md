@@ -3,15 +3,17 @@ These are rt-tick values. 1 second is represented as 8192 ticks on Contiki 2.4. 
 
 # **Execution Time Estimation**
 ## Clock Time
-start=clock_time();
-ecc_make_key (); // Any target function for time consumption
-diff=clock_time() - start;
+start=clock_time();  <br>
+ecc_make_key (); // Any target function for time consumption  <br>
+diff=clock_time() - start; <br>
 num_seconds=(double)diff/CLOCK_SECOND;
 
 ## Realtime Timer
-t1=RTIMER_NOW();
-ecc_make_key ();
+t1=RTIMER_NOW(); <br>
+ecc_make_key ();  <br>
 t2=RTIMER_NOW();
-printf("Seconds= %u\n", t2-t1 /RTIMER_SECOND);
+printf("Seconds= %u\n", t2-t1 /RTIMER_SECOND); 
+
+
 
 
