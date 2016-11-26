@@ -12,6 +12,6 @@ num_seconds=(double)diff/CLOCK_SECOND;
 t1=RTIMER_NOW();
 ecc_make_key ();
 t2=RTIMER_NOW();
-printf("Ticks= %u\n", t2-t1);
+printf("Seconds= %u\n", t2-t1 /RTIMER_SECOND);
 
 
