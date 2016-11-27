@@ -5,6 +5,9 @@ These are rt-tick values. 1 second is represented as 8192 ticks on Contiki 2.4. 
 ## Power Trace
 This [link](http://thingschat.blogspot.com/2015/04/contiki-os-using-powertrace-and.html) explains power trace in Contiki and also provides sample [code](https://github.com/codesniffer/contiki) to show power consumption
 
+## Sky Mote Current and Voltage
+ Skymote current in active mode is 600uA, sleep mode 3 uA, TX is 21 mA, RX is 23 mA and Voltage is 3.6V. 
+
 # **Execution Time Estimation**
 ## Clock Time
 start=clock_time();  <br>
